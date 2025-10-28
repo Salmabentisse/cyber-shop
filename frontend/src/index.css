@@ -1,0 +1,53 @@
+/* === Couleurs Neon Cyberpunk === */
+:root {
+  --bg-color: #0d0221;       /* fond violet/noir */
+  --neon-green: #b5ff00;     /* vert néon */
+  --neon-yellow: #ffdd35;    /* jaune néon */
+  --neon-purple: #9d00ff;    /* violet néon */
+  --card-bg: #1a0033;        /* fond cartes */
+}
+
+/* === Body === */
+body {
+  margin: 0;
+  font-family: 'Orbitron', sans-serif;
+  background-color: var(--bg-color);
+  color: var(--neon-green);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* === Titres et liens === */
+h1, h2, h3, a {
+  color: var(--neon-yellow);
+  text-shadow: 0 0 5px var(--neon-purple);
+}
+
+/* === Cartes produits === */
+.card {
+  background-color: var(--card-bg);
+  border: 2px solid var(--neon-purple);
+  border-radius: 12px;
+  padding: 10px;
+  margin: 10px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  box-shadow: 0 0 15px var(--neon-green);
+  transform: scale(1.03);
+}
+
+/* === Images === */
+.card img {
+  max-width: 100%;
+  border-radius: 8px;
+}
+
+/* === Grille des produits === */
+.grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
